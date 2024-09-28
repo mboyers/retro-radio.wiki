@@ -1,6 +1,6 @@
 # retro-radio
 
-![image info](./images/finished-front.jpg)
+![image info](https://github.com/mboyers/retro-radio/raw/main/images/finished-front.jpg)
 
 ## Overview
 
