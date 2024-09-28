@@ -91,12 +91,12 @@ streaming a radio station in their browser is actually paying attention to that 
 but I've never been a marketing guy.  Anyway, to keep on top of this, I built an area where I can test new streams to see if they work (and if
 I like them), before adding them: 
 
-<img src="![image](https://github.com/user-attachments/assets/e0d3b750-d82e-4bca-9b4c-ccfa31b8f87d)" alt="User Interface Stream Tester">
+<img src="https://github.com/mboyers/retro-radio/blob/main/images/ui-test.png?raw=true" alt="User Interface Stream Tester">
 
 In addition to a place for configuring stations, I also wanted a way to tune to a station without physically reaching
 the radio.  Yea, this goes against some of the principles I've outlined, but I tend to look at it as the best of both
 worlds:
 
-<img src="[./images/ui-listen.png](https://github.com/mboyers/retro-radio/raw/main/images/ui-listen.png)" alt="User Interface Choose Stations">
+<img src="https://github.com/mboyers/retro-radio/raw/main/images/ui-listen.png" alt="User Interface Choose Stations">
 
 
