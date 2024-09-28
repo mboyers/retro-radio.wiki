@@ -77,6 +77,8 @@ to VoiceRSS with the text of the current artist, song, and station, and plays wh
 
 [![Retro Radio Tuner Demo](https://img.youtube.com/vi/xBr8wc5PbYg/0.jpg)](https://www.youtube.com/watch?v=xBr8wc5PbYg)
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/xBr8wc5PbYg?si=mIVjXh3jlMcjbR20" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 # Web Interface
 
 In addition to the backend software for handling the radio controls, I wanted to keep a [web interface](https://github.com/mboyers/pi-radio-ui) for configuring it.
