@@ -25,7 +25,7 @@ this in the software, and stuck with the original pots, which are still in place
 
 The tuner was more interesting.  The tuning shaft was broken, and the string had fallen off.
 
-![Radio with broken shaft and disconnected string](./images/broken-shaft.jpg)
+![Radio with broken shaft and disconnected string](https://github.com/mboyers/retro-radio/blob/main/images/broken-shaft.jpg)
 
 Fixing the shaft was easy.  Figuring out how to wind the string around everything was a bit of a puzzle.  After tracing a bunch
 of different paths, I "wound" up with [this](./images/string.png).
@@ -35,7 +35,7 @@ I ended up buying a potentiometer that had its own shaft, then connecting it to 
 turning the radio shaft ends up turning the potentiometer.
 
 [//]: # (![Potentiometer fused with radio tuner shaft]&#40;./images/shaft-connected.jpg&#41;)
-<img src="./images/shaft-connected.jpg" width=300 alt="Radio Shaft fused with potentiometer shaft">
+<img src="![image](https://github.com/user-attachments/assets/d20c9e3e-a078-498e-a6a9-9265ff084ce7)" width=300 alt="Radio Shaft fused with potentiometer shaft">
 
 With all 3 potentiometers hooked up, I got two white LED lights to illuminate the tuner area and connected them to the pi. 
 With that, everything was connected.
@@ -91,12 +91,12 @@ streaming a radio station in their browser is actually paying attention to that 
 but I've never been a marketing guy.  Anyway, to keep on top of this, I built an area where I can test new streams to see if they work (and if
 I like them), before adding them: 
 
-<img src="./images/ui-test.png" alt="User Interface Stream Tester">
+<img src="![image](https://github.com/user-attachments/assets/e0d3b750-d82e-4bca-9b4c-ccfa31b8f87d)" alt="User Interface Stream Tester">
 
 In addition to a place for configuring stations, I also wanted a way to tune to a station without physically reaching
 the radio.  Yea, this goes against some of the principles I've outlined, but I tend to look at it as the best of both
 worlds:
 
-<img src="./images/ui-listen.png" alt="User Interface Choose Stations">
+<img src="[./images/ui-listen.png](https://github.com/mboyers/retro-radio/raw/main/images/ui-listen.png)" alt="User Interface Choose Stations">
 
 
