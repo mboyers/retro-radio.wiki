@@ -34,8 +34,7 @@ With the string back on, I needed to figure out how to connect a new potentiomet
 I ended up buying a potentiometer that had its own shaft, then connecting it to the existing radio's shaft with a coupler, so that
 turning the radio shaft ends up turning the potentiometer.
 
-[//]: # (![Potentiometer fused with radio tuner shaft]&#40;./images/shaft-connected.jpg&#41;)
-<img src="![image](https://github.com/user-attachments/assets/d20c9e3e-a078-498e-a6a9-9265ff084ce7)" width=300 alt="Radio Shaft fused with potentiometer shaft">
+<img src="https://github.com/mboyers/retro-radio/raw/main/images/shaft-connected.jpg" width=300 alt="Radio Shaft fused with potentiometer shaft">
 
 With all 3 potentiometers hooked up, I got two white LED lights to illuminate the tuner area and connected them to the pi. 
 With that, everything was connected.
