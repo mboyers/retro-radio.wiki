@@ -28,7 +28,7 @@ The tuner was more interesting.  The tuning shaft was broken, and the string had
 ![Radio with broken shaft and disconnected string](https://github.com/mboyers/retro-radio/blob/main/images/broken-shaft.jpg)
 
 Fixing the shaft was easy.  Figuring out how to wind the string around everything was a bit of a puzzle.  After tracing a bunch
-of different paths, I "wound" up with [this](./images/string.png).
+of different paths, I "wound" up with [this](https://github.com/mboyers/retro-radio/blob/main/images/string.png).
 
 With the string back on, I needed to figure out how to connect a new potentiometer to the original tuning shaft.
 I ended up buying a potentiometer that had its own shaft, then connecting it to the existing radio's shaft with a coupler, so that
